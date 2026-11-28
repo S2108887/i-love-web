@@ -1542,9 +1542,66 @@
       <p>Ongeveer 57% van de website-gebruikers zijn bots/crawlers.
       </p>
 
-
-      <p>TODO: Beschrijf deze dag vanaf Scott Jehl: Standards from the field.
+      <p>Scott Jehl: Standards from the field. Een web-standaard invoeren is goed voor performance,
+        want gebruikers hoeven dan minder javascript te downloaden: het zit al in hun webbrowser.
       </p>
+      <p>Een recente toevoeging is lazy loading voor video's. Lazy loading van audio kan ook.
+      </p>
+      <p>Het invoeren van een standaard schijnt minder moeilijk te zijn dan je zou denken.
+      </p>
+      <p>Het kan wel een dag duren om Chrome te compileren. Het compileren van Firefox gaat veel
+        sneller.
+      </p>
+      <p>Standaarden zijn niet altijd backwards compatible. Het element &lt;video&gt; ondersteunde
+        vroeger media-queries via het media-attribuut. Daarna ging die ondersteuning weg, maar
+        inmiddels is de ondersteuning weer terug.
+      </p>
+      <p>Web platform tests: tests die door alle webbrowsers worden uitgevoerd.
+      </p>
+      <p>Een standaard die mogelijk komt: meer poster-mogelijkheden voor een video. Momenteel gaat
+        het zo &lt;video poster="poster.jpg"&gt;. De voorgestelde oplossing is
+        &lt;poster&gt;-element binnen &lt;video&gt;. In &lt;poster&gt; kan je dan een &lt;img&gt;
+        plaatsen of een &lt;picture&gt;.
+      </p>
+      <p>Een andere voorgestelde feature is om video's en audio's te laten reageren op resize.
+        Momenteel wordt de grootte van het scherm alleen meegenomen bij page-load.
+      </p>
+
+      <p>Martin Michálek: Selling web performance. Begonnen in 1997; pagespeed.one; web performance
+        consultant.
+      </p>
+      <p>Het is niet altijd makkelijk om bedrijven te overtuigen dat ze meer aan web performance
+        moeten doen. Het kan helpen om de website te laten zien op een slome telefoon.
+      </p>
+      <p>LCP: largest contentful paint; CLS: cumulative layout switch.
+      </p>
+      <p>PPC? SEO?
+      </p>
+
+      <p>Risko Ruus: Performance regression tests.
+      </p>
+      <p><a href="https://web.dev/" rel="nofollow">web.dev</a> bevat informatie over web
+        performance.
+      </p>
+      <p>Harry Roberts heeft een cursus over devtools voor performance.
+      </p>
+
+      <p>Pat Meenan: Compression on the web 2026.
+      </p>
+      <p>Compressie is gewoonlijk niet het belangrijkste performance-onderwerp.
+      </p>
+      <p>Compression dictionary voor http respons. In plaats van een stuk respons kan er een
+        verwijzing staan naar een eerder stuk respons. Hierdoor hoef je minder bytes te versturen.
+      </p>
+      <p>Pat Meenan heeft de <a href="https://github.com/pmeenan/dictionary-worker">repository
+          dictionary-worker</a> gemaakt. Er staat weinig informatie in de readme.
+      </p>
+      <p>Compression dictionaries zijn nog niet baseline. Is je netwerksnelheid hoog, dan kan een
+        compression dictionary de performance verslechteren. De oplossing is dan om een laag
+        compressieniveau te gebruiken.
+      </p>
+
+      <p>Todo: Ga verder vanaf Tim Vereecke: Beyond the p75.</p>
 
 
     </article>
