@@ -1761,7 +1761,54 @@
 
     <article>
       <h2>2026-12-01</h2>
-      <p>Vandaag zijn er CSS-opdrachten over animatie.
+      <p>Vandaag zijn er CSS-opdrachten over animatie met @keyframes.
+      </p>
+
+      <p>Je kan in devtools de snelheid van animaties aanpassen.
+      </p>
+      <p><a href="https://valhead.com/">Val Head</a> heeft een boek geschreven over het ontwerpen
+        van UI-animaties: "Designing Interface Animation".
+      </p>
+
+      <p>@keyframes naam { ... }. De naam van een animatie hoeft niet met -- te beginnen, maar dat
+        wordt wel aangeraden.
+      </p>
+      <p>Om een animatie te activeren moet je altijd animation-name en animation-duration ingesteld
+        hebben.
+      </p>
+      <p>In een @keyframes-blok kan je meerdere percentageblokken hebben. Je kan ook meerdere
+        percentages combineren in hetzelfde blok via een komma: 0%, 100% { ... }
+      </p>
+
+      <p>animation-iteration-count: 3; /*Drie keer herhalen*/
+      </p>
+
+      <p>animation-direction: alternate; /*Eerst van 0% naar 100% en dan weer terug.*/
+      </p>
+
+      <p>animation-iteration-count kan ook op infinite.
+      </p>
+      <p>animation-timing-function is al eerder uitgelegd. Defaultwaarde is ease. Je kan deze ook
+        opgeven binnen een percentageblok in @keyframes.
+      </p>
+      <p>animation-timing-function is niet zo relevant voor animaties die kort duren.
+      </p>
+      <p>Verder handig: animation-delay, sibling-index(), sibling-count().
+      </p>
+      <p>animation-fill-mode: geeft aan wat er na een animatie moet gebeuren. forwards zorgt ervoor
+        dat de eigenschappen na de animatie behouden blijven.
+      </p>
+      <p>pointer-events:none; /*Het element reageert niet meer op muis/touch.*/
+      </p>
+      <p>background-clip: text; /*De achtergrond is alleen op de plaats waar de tekst is.*/
+      </p>
+      <p>animation-play-state: paused; /*running kan ook.*/
+      </p>
+
+      <p>Om geluid toe te voegen heb je een url nodig waar het geluid staat. Vervolgens kan je dan
+        in javascript doen: const sound = new Audio("url naar geluid")
+      </p>
+      <p>Afspelen van geluid: sound.play()
       </p>
 
     </article>
