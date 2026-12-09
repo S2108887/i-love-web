@@ -1,0 +1,24 @@
+html {
+    --correct: hsl(from green h s 90%);
+    --verkeerd: hsl(from red h s 90%);
+}
+
+form {
+    padding: 1rem;
+}
+
+form:has(+form) {
+    margin-bottom: 2rem;
+}
+
+form:has(:invalid) {
+    background-color: var(--verkeerd);
+}
+
+fieldset:valid {
+    background-color: var(--correct);
+    legend::after {
+        content: "✓";
+        margin-left: 1rem;
+    }
+}
