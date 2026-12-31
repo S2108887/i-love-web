@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "Literata";
+    font-style: normal;
+    font-weight: 100 1000;
+    font-display: fallback;
+    src: url("../assets/fonts/Literata.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Literata";
+    font-style: italic;
+    font-weight: 100 1000;
+    font-display: fallback;
+    src: url("../assets/fonts/Literata-Italic.ttf") format("truetype");
+}
+
+body {
+    font-family: "Literata", serif;
+    font-size: 1.1rem;
+}
+
+p {
+    max-width: 20em;
+    line-height: 1.4;
+}
