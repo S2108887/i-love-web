@@ -14,12 +14,25 @@
     src: url("../assets/fonts/Literata-Italic.ttf") format("truetype");
 }
 
+html {
+    --phi: 1.618033;
+}
+
 body {
     font-family: "Literata", serif;
     font-size: 1.1rem;
 }
 
 p {
-    max-width: 20em;
+    max-width: 25em;
     line-height: 1.4;
+}
+
+math {
+    font-size: calc(var(--phi)*1.1rem);
+}
+
+ms {
+    font-size: 1.1rem;
+    font-family: "Literata";
 }
