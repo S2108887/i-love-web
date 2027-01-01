@@ -16,6 +16,10 @@
 
 html {
     --phi: 1.618033;
+
+    --afstand-3: 1.1rem;
+    --afstand-2: calc(pow(var(--phi), -1)*var(--afstand-3));
+    --afstand-1: calc(pow(var(--phi), -2)*var(--afstand-3));
 }
 
 body {
@@ -32,7 +36,23 @@ math {
     font-size: calc(var(--phi)*1.1rem);
 }
 
-ms {
-    font-size: 1.1rem;
-    font-family: "Literata";
+dl.symbooldefinities {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    align-items: center;
+    gap: var(--afstand-3);
+
+    dt {
+        display: grid;
+        grid-template-columns: max-content max-content;
+        justify-content: space-between;
+
+        gap: var(--afstand-1);
+    }
+
+    dd {
+        margin: 0;
+    }
+
+
 }
